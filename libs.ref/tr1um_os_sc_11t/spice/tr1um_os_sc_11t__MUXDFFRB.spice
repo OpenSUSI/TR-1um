@@ -1,0 +1,42 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUXDFFRB.sch
+.subckt tr1um_os_sc_11t__MUXDFFRB A B CK RSTB S Q QB VDD VSS
+*.PININFO VDD:B VSS:B CK:I A:I B:I S:I RSTB:I QB:O Q:O
+MP5 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+MN11 CKB CK VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP6 CKP CKB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+MN12 CKP CKB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP0 n10 S VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN18 n10 S VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP15 n4 A VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MP16 n3 S n4 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN14 n4 n10 n3 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MN13 n4 A VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP18 n2 B VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MP17 n3 n10 n2 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN15 n3 S n2 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MN16 n2 B VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP1 n1 n3 VDD VDD PMOS w=11.2u l=1.0u nrd=0 nrs=0
+MN17 n1 n3 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP14 n11 n1 VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MP13 n8 CKP n11 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN1 n8 CKB n9 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MN0 n9 n1 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP10 QM n8 VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN4 QM n8 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP11 n7 QM VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MP12 n8 CKB n7 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN2 n8 CKP n7 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MN3 n7 QM VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP9 QS CKB QM VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN5 QM CKP QS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP2 QB QS VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+MP3 QB RSTB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+MN9 QB RSTB n5 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MN8 n5 QS VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP7 n6 QB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MP8 QS CKP n6 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+MN6 QS CKB n6 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MN7 n6 QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MP4 Q QB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+MN10 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+.ends

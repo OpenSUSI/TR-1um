@@ -1,0 +1,4 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__TAP2.sch
+.subckt tr1um_os_sc_11t__TAP2 VDD VSS
+*.PININFO VSS:B VDD:B
+.ends

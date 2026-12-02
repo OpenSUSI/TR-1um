@@ -1,0 +1,16 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUX2.sch
+.subckt tr1um_os_sc_11t__MUX2 A B S Y VDD VSS
+*.PININFO B:I S:I Y:O VDD:B VSS:B A:I
+XM13 net1 S VDD VDD PMOS w=5.2u l=1u nrd=0 nrs=0
+XM9 net2 B VDD VDD PMOS w=5.2u l=1u nrd=0 nrs=0
+XM8 net4 net1 net2 VDD PMOS w=5.2u l=1u nrd=0 nrs=0
+XM10 Y net4 VDD VDD PMOS w=11.2u l=1u nrd=0 nrs=0
+XM2 net4 S net3 VDD PMOS w=5.2u l=1u nrd=0 nrs=0
+XM12 net1 S VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+XM3 net2 B VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+XM1 Y net4 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+XM5 net3 A VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+XM6 net4 S net2 VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+XM4 net4 net1 net3 VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+XM7 net3 A VDD VDD PMOS w=5.2u l=1u nrd=0 nrs=0
+.ends
