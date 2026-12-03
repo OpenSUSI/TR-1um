@@ -1,9 +1,20 @@
-# TR-1um LVS v0.001 
-# Original version was made by jun1okamura from TokaiRika's document 
+# TR-1um LVS v0.001
+# Original version was made by jun1okamura from TokaiRika's document
 # LICENSE: Apache License Version 2.0, January 2004,
 #          http://www.apache.org/licenses/
-# ----- ------ ----- ----- ------ ----- ----- ------ ----- 
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 # See: https://www.klayout.de/doc-qt5/manual/lvs_device_extractors.html
+require 'rubygems'
+tool_version = RBA::Application.instance.version.sub(/^KLayout\s+/, "")
+check_version = Gem::Version.new(tool_version) >= Gem::Version.new("0.30.13")
+
+if check_version
+  puts("Klayout version => #{tool_version} (Using recommended API)")
+else
+  # raise "KLayout #{required} or later is required (found #{tool_version})"
+  puts("Klayout version => #{tool_version} (Using older API)")
+end
+
 # Run mode {deep(default), flat}
 if $run_mode == 'flat'
     puts("Setting running mode => flat")
@@ -12,43 +23,61 @@ else
     puts("Setting running mode => deep")
     deep          # Hierarchical extraction
 end
-# ----- ------ ----- ----- ------ ----- ----- ------ ----- 
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 # Define Top Cell
-if $input 
+if $input
     if $top_cell
         source($input, $top_cell)
     else
         source($input)
     end
 end
-# ----- ------ ----- ----- ------ ----- ----- ------ ----- 
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 # Extract Netlist Only
 if $netlist_only
     NET_ONLY = true
 else
     NET_ONLY = false
 end
-# ----- ------ ----- ----- ------ ----- ----- ------ ----- 
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 # Output report(lvsdb) file
 if $report
     report_lvs($report)
 else
     report_lvs    # LVS report window
 end
-# ----- ------ ----- ----- ------ ----- ----- ------ ----- 
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 # Extract Netlist Only
 if $ignore_top_ports_mismatch
     IGNORE_TOP_PORTS_MISMATCH = true
 else
     IGNORE_TOP_PORTS_MISMATCH = false
 end
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+# Spice net format {simulation(default), lvs}
+if $spice_format == 'lvs'
+    puts("Setting spice net format => lvs")
+    spice_format = 'lvs'
+else
+    puts("Setting spice net format => simulation")
+    spice_format = 'simulation'
+end
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+
+skip_warnings = false
+
+NO_COMBINE = $no_combine
+puts "no combine_devices (no_combine=true)" if NO_COMBINE
+
+STRICT_STDCEL_PINS = $strict_stdcel_pins
+puts "Unset equivalent_pins for STDCELL (strict_stdcel_pins=true)" if STRICT_STDCEL_PINS
+
 #----
 # %include ../../drc/IP62/00_Layers.drc
 # %include ../../drc/IP62/02_Device.drc
-# %include 00_Extract.lvs
-# %include 01_Extract.lvs
-# %include ../03_Combiner.lvs
-# %include 02_Extract.lvs
+# %include 00_DerivedLayers.lvs
+# %include ../01_Combiner.lvs
+# %include ../02_Device.lvs
+# %include 03_Extract.lvs
 # %include ../04_Custom.lvs
 # %include ../05_Compare.lvs
-### %include test.lvs
