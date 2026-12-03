@@ -1,12 +1,12 @@
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__RSLATCH.sch
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__RSLATCH.sch
 .subckt tr1um_os_sc_11t__RSLATCH R S Q QB VDD VSS
 *.PININFO VDD:B VSS:B R:I S:I QB:O Q:O
-MP1 n2 R VDD VDD PMOS w=10.2u l=1.0u nrd=0 nrs=0
-MP0 Q QB n2 VDD PMOS w=10.2u l=1.0u nrd=0 nrs=0
-MN1 Q R VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MN0 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP2 n1 S VDD VDD PMOS w=10.2u l=1.0u nrd=0 nrs=0
-MP3 QB Q n1 VDD PMOS w=10.2u l=1.0u nrd=0 nrs=0
-MN2 QB S VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MN3 QB Q VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MMP1 n2 R VDD VDD PMOS w=10.2u l=1.0u
+MMP0 Q QB n2 VDD PMOS w=10.2u l=1.0u
+MMN1 Q R VSS VSS NMOS w=3.4u l=1.0u
+MMN0 Q QB VSS VSS NMOS w=3.4u l=1.0u
+MMP2 n1 S VDD VDD PMOS w=10.2u l=1.0u
+MMP3 QB Q n1 VDD PMOS w=10.2u l=1.0u
+MMN2 QB S VSS VSS NMOS w=3.4u l=1.0u
+MMN3 QB Q VSS VSS NMOS w=3.4u l=1.0u
 .ends

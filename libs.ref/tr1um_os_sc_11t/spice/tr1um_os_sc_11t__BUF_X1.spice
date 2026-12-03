@@ -1,8 +1,8 @@
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUF_X1.sch
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUF_X1.sch
 .subckt tr1um_os_sc_11t__BUF_X1 A Y VDD VSS
 *.PININFO A:I Y:O VDD:B VSS:B
-M7 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
-M1 Y net1 VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
-M3 net1 A VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
-M2 Y net1 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+MM7 net1 A VDD VDD PMOS w=10.2u l=1u
+MM1 Y net1 VDD VDD PMOS w=10.2u l=1u
+MM3 net1 A VSS VSS NMOS w=3.4u l=1u
+MM2 Y net1 VSS VSS NMOS w=3.4u l=1u
 .ends

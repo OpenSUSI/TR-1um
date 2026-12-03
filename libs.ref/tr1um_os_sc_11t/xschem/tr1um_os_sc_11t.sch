@@ -29,16 +29,16 @@ C {tr1um_os_sc_11t__OR3.sym} 300 -1820 0 0 {name=x35}
 C {tr1um_os_sc_11t__OR4.sym} 500 -1820 0 0 {name=x36}
 C {tr1um_os_sc_11t__XNOR2.sym} 100 -1980 0 0 {name=x37}
 C {tr1um_os_sc_11t__XOR2.sym} 300 -1980 0 0 {name=x38}
-C {tr1um_os_sc_11t__FILL2.sym} 340 -920 0 0 {name=x7 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__FILL3.sym} 540 -920 0 0 {name=x8 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__AOI21.sym} 160 -330 0 0 {name=x9 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__AOI22.sym} 360 -330 0 0 {name=x10 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__OAI21.sym} 160 -1650 0 0 {name=x11 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__OAI22.sym} 370 -1650 0 0 {name=x12 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
+C {tr1um_os_sc_11t__FILL2.sym} 340 -920 0 0 {name=x7}
+C {tr1um_os_sc_11t__FILL3.sym} 540 -920 0 0 {name=x8 }
+C {tr1um_os_sc_11t__AOI21.sym} 160 -330 0 0 {name=x9}
+C {tr1um_os_sc_11t__AOI22.sym} 360 -330 0 0 {name=x10}
+C {tr1um_os_sc_11t__OAI21.sym} 160 -1650 0 0 {name=x11}
+C {tr1um_os_sc_11t__OAI22.sym} 370 -1650 0 0 {name=x12}
 C {tr1um_os_sc_11t__DFF.sym} 130 -770 0 0 {name=x13}
 C {tr1um_os_sc_11t__EDFFRB.sym} 730 -770 0 0 {name=x14}
 C {tr1um_os_sc_11t__MUXDFFRB.sym} 930 -770 0 0 {name=x15}
 C {tr1um_os_sc_11t__RSLATCH.sym} 1130 -770 0 0 {name=x17}
-C {tr1um_os_sc_11t__FILL1.sym} 140 -920 0 0 {name=x18 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__TAP2.sym} 740 -920 0 0 {name=x23 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
-C {tr1um_os_sc_11t__TAP3.sym} 940 -920 0 0 {name=x24 VDD=VDD VSS=VSS prefix=tr1um_os_sc_11t_ }
+C {tr1um_os_sc_11t__FILL1.sym} 140 -920 0 0 {name=x18}
+C {tr1um_os_sc_11t__TAP2.sym} 740 -920 0 0 {name=x23}
+C {tr1um_os_sc_11t__TAP3.sym} 940 -920 0 0 {name=x24}

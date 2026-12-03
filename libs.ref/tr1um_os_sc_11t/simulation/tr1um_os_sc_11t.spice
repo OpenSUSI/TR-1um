@@ -1,4 +1,4 @@
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t.sch
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t.sch
 .subckt tr1um_os_sc_11t
 
 x1 net1 net2 net3 net4 net5 tr1um_os_sc_11t__AND2_X1
@@ -40,8 +40,8 @@ x24 net190 net191 tr1um_os_sc_11t__TAP3
 .ends
 
 * expanding   symbol:  tr1um_os_sc_11t__AND2_X1.sym # of pins=5
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AND2_X1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AND2_X1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AND2_X1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AND2_X1.sch
 .subckt tr1um_os_sc_11t__AND2_X1 A B Y VDD VSS
 *.PININFO Y:O A:I B:I VDD:B VSS:B
 XM7 net1 B VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -54,8 +54,8 @@ XM5 net2 B VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__AND3_X1.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AND3_X1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AND3_X1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AND3_X1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AND3_X1.sch
 .subckt tr1um_os_sc_11t__AND3_X1 A B C Y VDD VSS
 *.PININFO Y:O A:I B:I VDD:B VSS:B C:I
 XM4 net1 C VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -70,8 +70,8 @@ XM7 net3 C VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__AND4_X1.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AND4_X1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AND4_X1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AND4_X1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AND4_X1.sch
 .subckt tr1um_os_sc_11t__AND4_X1 A B C D Y VDD VSS
 *.PININFO Y:O A:I B:I VDD:B VSS:B C:I D:I
 XM7 net1 A net4 VSS NMOS w=3.4u l=1u nrd=0 nrs=0
@@ -88,8 +88,8 @@ XM2 net1 B VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__BUFTH.sym # of pins=4
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUFTH.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUFTH.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUFTH.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUFTH.sch
 .subckt tr1um_os_sc_11t__BUFTH A Y VDD VSS
 *.PININFO A:I Y:O VDD:B VSS:B
 XM7 net1 A net2 VDD PMOS w=5.1u l=1u nrd=0 nrs=0
@@ -106,8 +106,8 @@ XM10 net3 net1 VDD VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__BUF_X1.sym # of pins=4
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUF_X1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUF_X1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUF_X1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUF_X1.sch
 .subckt tr1um_os_sc_11t__BUF_X1 A Y VDD VSS
 *.PININFO A:I Y:O VDD:B VSS:B
 XM7 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -118,8 +118,8 @@ XM2 Y net1 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__BUF_X2.sym # of pins=4
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUF_X2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__BUF_X2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUF_X2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__BUF_X2.sch
 .subckt tr1um_os_sc_11t__BUF_X2 A Y VDD VSS
 *.PININFO A:I Y:O VDD:B VSS:B
 XM7 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -130,8 +130,8 @@ XM2 Y net1 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0 m=2
 
 
 * expanding   symbol:  tr1um_os_sc_11t__DEL1.sym # of pins=4
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DEL1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DEL1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DEL1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DEL1.sch
 .subckt tr1um_os_sc_11t__DEL1 A Y VDD VSS
 *.PININFO A:I Y:O VDD:B VSS:B
 XM9 net3 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -146,8 +146,8 @@ XM3 net1 net2 VSS VSS NMOS w=3.4u l=2u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__DFFRB.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFFRB.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFFRB.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFFRB.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFFRB.sch
 .subckt tr1um_os_sc_11t__DFFRB CK D RSTB Q QB VDD VSS
 *.PININFO VDD:B VSS:B CK:I D:I RSTB:I QB:O Q:O
 XMP3 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
@@ -183,8 +183,8 @@ XMN2 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__DFFS.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFFS.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFFS.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFFS.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFFS.sch
 .subckt tr1um_os_sc_11t__DFFS CK D SET Q QB VDD VSS
 *.PININFO VDD:B VSS:B CK:I D:I SET:I QB:O Q:O
 XMP3 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
@@ -219,8 +219,8 @@ XMN2 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__INV_X1.sym # of pins=4
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__INV_X1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__INV_X1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__INV_X1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__INV_X1.sch
 .subckt tr1um_os_sc_11t__INV_X1 A Y VDD VSS
 *.PININFO A:I Y:O VSS:B VDD:B
 XM7 Y A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -229,8 +229,8 @@ XM2 Y A VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__INV_X2.sym # of pins=4
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__INV_X2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__INV_X2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__INV_X2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__INV_X2.sch
 .subckt tr1um_os_sc_11t__INV_X2 A Y VDD VSS
 *.PININFO A:I Y:O VSS:B VDD:B
 XM7 Y A VDD VDD PMOS w=16.2u l=1u nrd=0 nrs=0
@@ -239,8 +239,8 @@ XM2 Y A VSS VSS NMOS w=6.6u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__MUX2.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUX2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUX2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__MUX2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__MUX2.sch
 .subckt tr1um_os_sc_11t__MUX2 A B S Y VDD VSS
 *.PININFO B:I S:I Y:O VDD:B VSS:B A:I
 XM13 net1 S VDD VDD PMOS w=5.2u l=1u nrd=0 nrs=0
@@ -259,8 +259,8 @@ XM7 net3 A VDD VDD PMOS w=5.2u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__NAND2.sym # of pins=5
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NAND2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NAND2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND2.sch
 .subckt tr1um_os_sc_11t__NAND2 A B Y VDD VSS
 *.PININFO A:I B:I Y:O VSS:B VDD:B
 XM7 Y B VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -271,8 +271,8 @@ XM3 net1 B VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__NAND3.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NAND3.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NAND3.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND3.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND3.sch
 .subckt tr1um_os_sc_11t__NAND3 A B C Y VDD VSS
 *.PININFO B:I C:I Y:O VSS:B VDD:B A:I
 XM1 Y C VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -285,8 +285,8 @@ XM3 net2 C VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__NAND4.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NAND4.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NAND4.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND4.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND4.sch
 .subckt tr1um_os_sc_11t__NAND4 A B C D Y VDD VSS
 *.PININFO C:I D:I Y:O VSS:B VDD:B A:I B:I
 XM4 Y D VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -301,8 +301,8 @@ XM5 net1 D VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__NOR2.sym # of pins=5
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NOR2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NOR2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NOR2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NOR2.sch
 .subckt tr1um_os_sc_11t__NOR2 A B Y VDD VSS
 *.PININFO A:I B:I Y:O VDD:B VSS:B
 XM7 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -313,8 +313,8 @@ XM3 Y B VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__NOR3.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NOR3.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NOR3.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NOR3.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NOR3.sch
 .subckt tr1um_os_sc_11t__NOR3 A B C Y VDD VSS
 *.PININFO B:I A:I Y:O VDD:B VSS:B C:I
 XM7 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -327,8 +327,8 @@ XM5 Y B VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__NOR4.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NOR4.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__NOR4.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NOR4.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NOR4.sch
 .subckt tr1um_os_sc_11t__NOR4 A B C D Y VDD VSS
 *.PININFO B:I A:I Y:O VDD:B VSS:B C:I D:I
 XM8 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -343,8 +343,8 @@ XM5 Y B VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__OR2.sym # of pins=5
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OR2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OR2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OR2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OR2.sch
 .subckt tr1um_os_sc_11t__OR2 A B Y VDD VSS
 *.PININFO B:I A:I Y:O VDD:B VSS:B
 XM7 net2 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -357,8 +357,8 @@ XM5 Y net1 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__OR3.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OR3.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OR3.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OR3.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OR3.sch
 .subckt tr1um_os_sc_11t__OR3 A B C Y VDD VSS
 *.PININFO B:I A:I Y:O VDD:B VSS:B C:I
 XM8 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -373,8 +373,8 @@ XM5 net3 A VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__OR4.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OR4.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OR4.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OR4.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OR4.sch
 .subckt tr1um_os_sc_11t__OR4 A B C D Y VDD VSS
 *.PININFO A:I B:I Y:O VDD:B VSS:B C:I D:I
 XM10 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -391,8 +391,8 @@ XM6 Y net3 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__XNOR2.sym # of pins=5
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__XNOR2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__XNOR2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__XNOR2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__XNOR2.sch
 .subckt tr1um_os_sc_11t__XNOR2 A B Y VDD VSS
 *.PININFO VDD:B VSS:B A:I B:I Y:O
 XM10 net1 B VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -409,8 +409,8 @@ XM8 net2 A VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__XOR2.sym # of pins=5
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__XOR2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__XOR2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__XOR2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__XOR2.sch
 .subckt tr1um_os_sc_11t__XOR2 A B Y VDD VSS
 *.PININFO VDD:B VSS:B A:I B:I Y:O
 XM10 net1 A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -427,8 +427,8 @@ XM6 Y A net4 VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__FILL2.sym # of pins=2
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__FILL2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__FILL2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL2.sch
 .subckt tr1um_os_sc_11t__FILL2 VDD VSS
 *.PININFO VSS:B VDD:B
 XM7 VDD VSS VDD VDD PMOS w=15.8u l=3.2u nrd=0 nrs=0
@@ -437,8 +437,8 @@ XM2 VSS VDD VSS VSS NMOS w=13.1u l=3.2u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__FILL3.sym # of pins=2
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__FILL3.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__FILL3.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL3.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL3.sch
 .subckt tr1um_os_sc_11t__FILL3 VDD VSS
 *.PININFO VSS:B VDD:B
 XM7 VDD VSS VDD VDD PMOS w=15.8u l=8.6u nrd=0 nrs=0
@@ -447,8 +447,8 @@ XM2 VSS VDD VSS VSS NMOS w=13.1u l=8.6u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__AOI21.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AOI21.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AOI21.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AOI21.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AOI21.sch
 .subckt tr1um_os_sc_11t__AOI21 A1 A2 B Y VDD VSS
 *.PININFO A1:I A2:I Y:O VSS:B VDD:B B:I
 XM7 net1 A2 VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -461,8 +461,8 @@ XM5 Y B net1 VDD PMOS w=10.2u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__AOI22.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AOI22.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__AOI22.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AOI22.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__AOI22.sch
 .subckt tr1um_os_sc_11t__AOI22 A1 A2 B1 B2 Y VDD VSS
 *.PININFO A1:I A2:I Y:O VSS:B VDD:B B2:I B1:I
 XM7 net1 A2 VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -477,8 +477,8 @@ XM8 net3 B1 VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__OAI21.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OAI21.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OAI21.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OAI21.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OAI21.sch
 .subckt tr1um_os_sc_11t__OAI21 A1 A2 B Y VDD VSS
 *.PININFO A1:I A2:I Y:O VDD:B VSS:B B:I
 XM7 net1 A1 VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -491,8 +491,8 @@ XM5 Y B net2 VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__OAI22.sym # of pins=7
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OAI22.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__OAI22.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OAI22.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__OAI22.sch
 .subckt tr1um_os_sc_11t__OAI22 A1 A2 B1 B2 Y VDD VSS
 *.PININFO A1:I A2:I Y:O VDD:B VSS:B B1:I B2:I
 XM7 net1 A1 VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
@@ -507,8 +507,8 @@ XM8 Y B2 net2 VSS NMOS w=3.4u l=1u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__DFF.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFF.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFF.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFF.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFF.sch
 .subckt tr1um_os_sc_11t__DFF CK D Q QB VDD VSS
 *.PININFO VDD:B VSS:B CK:I D:I QB:O Q:O
 XMP1 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
@@ -539,8 +539,8 @@ XMN2 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__EDFFRB.sym # of pins=8
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__EDFFRB.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__EDFFRB.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__EDFFRB.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__EDFFRB.sch
 .subckt tr1um_os_sc_11t__EDFFRB CK D E RSTB Q QB VDD VSS
 *.PININFO VDD:B VSS:B CK:I D:I E:I RSTB:I QB:O Q:O
 XMP5 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
@@ -585,8 +585,8 @@ XMN10 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__MUXDFFRB.sym # of pins=9
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUXDFFRB.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUXDFFRB.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__MUXDFFRB.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__MUXDFFRB.sch
 .subckt tr1um_os_sc_11t__MUXDFFRB A B CK RSTB S Q QB VDD VSS
 *.PININFO VDD:B VSS:B CK:I A:I B:I S:I RSTB:I QB:O Q:O
 XMP5 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
@@ -631,8 +631,8 @@ XMN10 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__RSLATCH.sym # of pins=6
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__RSLATCH.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__RSLATCH.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__RSLATCH.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__RSLATCH.sch
 .subckt tr1um_os_sc_11t__RSLATCH R S Q QB VDD VSS
 *.PININFO VDD:B VSS:B R:I S:I QB:O Q:O
 XMP1 n2 R VDD VDD PMOS w=10.2u l=1.0u nrd=0 nrs=0
@@ -647,24 +647,24 @@ XMN3 QB Q VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
 
 
 * expanding   symbol:  tr1um_os_sc_11t__FILL1.sym # of pins=2
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__FILL1.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__FILL1.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL1.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL1.sch
 .subckt tr1um_os_sc_11t__FILL1 VDD VSS
 *.PININFO VSS:B VDD:B
 .ends
 
 
 * expanding   symbol:  tr1um_os_sc_11t__TAP2.sym # of pins=2
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__TAP2.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__TAP2.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__TAP2.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__TAP2.sch
 .subckt tr1um_os_sc_11t__TAP2 VDD VSS
 *.PININFO VSS:B VDD:B
 .ends
 
 
 * expanding   symbol:  tr1um_os_sc_11t__TAP3.sym # of pins=2
-** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__TAP3.sym
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__TAP3.sch
+** sym_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__TAP3.sym
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__TAP3.sch
 .subckt tr1um_os_sc_11t__TAP3 VDD VSS
 *.PININFO VSS:B VDD:B
 .ends

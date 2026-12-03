@@ -1,32 +1,32 @@
-** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFFS.sch
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__DFFS.sch
 .subckt tr1um_os_sc_11t__DFFS CK D SET Q QB VDD VSS
 *.PININFO VDD:B VSS:B CK:I D:I SET:I QB:O Q:O
-MP3 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
-MN0 CKB CK VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP4 CKP CKB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
-MN1 CKP CKB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP5 n7 D VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MP6 n3 CKP n7 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN4 n3 CKB n4 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MN3 n4 D VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP9 QM n3 VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN7 QM n3 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP8 n2 QM VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MP7 n3 CKB n2 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN5 n3 CKP n2 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MN6 n2 QM VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP10 QS CKB QM VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN8 QM CKP QS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP0 n5 QS VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MP1 QB SET n5 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN11 QB QS VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP13 n6 QS VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MP14 QB SET n6 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN12 QB SET VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP12 n1 QB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MP11 QS CKP n1 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
-MN9 QS CKB n1 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MN10 n1 QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
-MP2 Q QB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
-MN2 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+MMP3 CKB CK VDD VDD PMOS w=10.4u l=1.0u
+MMN0 CKB CK VSS VSS NMOS w=3.4u l=1.0u
+MMP4 CKP CKB VDD VDD PMOS w=10.4u l=1.0u
+MMN1 CKP CKB VSS VSS NMOS w=3.4u l=1.0u
+MMP5 n7 D VDD VDD PMOS w=5.2u l=1.0u
+MMP6 n3 CKP n7 VDD PMOS w=5.2u l=1.0u
+MMN4 n3 CKB n4 VSS NMOS w=3.4u l=1.0u
+MMN3 n4 D VSS VSS NMOS w=3.4u l=1.0u
+MMP9 QM n3 VDD VDD PMOS w=5.2u l=1.0u
+MMN7 QM n3 VSS VSS NMOS w=3.4u l=1.0u
+MMP8 n2 QM VDD VDD PMOS w=5.2u l=1.0u
+MMP7 n3 CKB n2 VDD PMOS w=5.2u l=1.0u
+MMN5 n3 CKP n2 VSS NMOS w=3.4u l=1.0u
+MMN6 n2 QM VSS VSS NMOS w=3.4u l=1.0u
+MMP10 QS CKB QM VDD PMOS w=5.2u l=1.0u
+MMN8 QM CKP QS VSS NMOS w=3.4u l=1.0u
+MMP0 n5 QS VDD VDD PMOS w=5.2u l=1.0u
+MMP1 QB SET n5 VDD PMOS w=5.2u l=1.0u
+MMN11 QB QS VSS VSS NMOS w=3.4u l=1.0u
+MMP13 n6 QS VDD VDD PMOS w=5.2u l=1.0u
+MMP14 QB SET n6 VDD PMOS w=5.2u l=1.0u
+MMN12 QB SET VSS VSS NMOS w=3.4u l=1.0u
+MMP12 n1 QB VDD VDD PMOS w=5.2u l=1.0u
+MMP11 QS CKP n1 VDD PMOS w=5.2u l=1.0u
+MMN9 QS CKB n1 VSS NMOS w=3.4u l=1.0u
+MMN10 n1 QB VSS VSS NMOS w=3.4u l=1.0u
+MMP2 Q QB VDD VDD PMOS w=10.4u l=1.0u
+MMN2 Q QB VSS VSS NMOS w=3.4u l=1.0u
 .ends
