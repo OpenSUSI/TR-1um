@@ -1,0 +1,94 @@
+* Created by KLayout
+*** My special header ***
+
+* cell tr1um_os_sc_11t__EDFFRB
+* pin CK
+* pin CKB
+* pin CKP
+* pin D
+* pin E
+* pin Q
+* pin QB
+* pin QM
+* pin QS
+* pin RSTB
+* pin vdd
+* pin vss
+.SUBCKT tr1um_os_sc_11t__EDFFRB CK CKB CKP D E Q QB QM QS RSTB vdd vss
+* device instance $1 r0 *1 48.4,39.2 PMOS
+XM$1 \$23 \$9 vdd vdd PMOS L=1u W=5.2u AS=14.56p AD=3.12p PS=16u PD=6.4u
+* device instance $2 r0 *1 50.6,39.2 PMOS
+XM$2 \$14 CKP \$23 vdd PMOS L=1u W=5.2u AS=3.12p AD=7.8p PS=6.4u PD=8.2u
+* device instance $3 r0 *1 54.6,39.2 PMOS
+XM$3 \$15 CKB \$14 vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $4 r0 *1 58.6,39.2 PMOS
+XM$4 vdd QM \$15 vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $5 r0 *1 62.6,39.2 PMOS
+XM$5 QM \$14 vdd vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $6 r0 *1 66.6,39.2 PMOS
+XM$6 QS CKB QM vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $7 r0 *1 70.6,39.2 PMOS
+XM$7 \$17 CKP QS vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $8 r0 *1 74.6,39.2 PMOS
+XM$8 vdd QB \$17 vdd PMOS L=1u W=5.2u AS=7.8p AD=13p PS=8.2u PD=10.2u
+* device instance $9 r0 *1 80.6,39.2 PMOS
+XM$9 QB QS vdd vdd PMOS L=1u W=10.4u AS=27.56p AD=15.6p PS=26.2u PD=16.4u
+* device instance $10 r0 *1 84.6,39.2 PMOS
+XM$10 vdd RSTB QB vdd PMOS L=1u W=10.4u AS=15.6p AD=29.12p PS=16.4u PD=32u
+* device instance $11 r0 *1 5.1,42.2 PMOS
+XM$11 vdd \$11 \$9 vdd PMOS L=1u W=11.2u AS=31.36p AD=31.36p PS=28u PD=28u
+* device instance $12 r0 *1 36.4,41.8 PMOS
+XM$12 vdd CK CKB vdd PMOS L=1u W=10.4u AS=29.12p AD=15.6p PS=26.4u PD=13.4u
+* device instance $13 r0 *1 40.4,41.8 PMOS
+XM$13 CKP CKB vdd vdd PMOS L=1u W=10.4u AS=15.6p AD=29.12p PS=13.4u PD=26.4u
+* device instance $14 r0 *1 15.3,39.2 PMOS
+XM$14 \$10 D vdd vdd PMOS L=1u W=5.2u AS=15.6p AD=7.8p PS=16.4u PD=8.2u
+* device instance $15 r0 *1 19.3,39.2 PMOS
+XM$15 \$11 \$3 \$10 vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $16 r0 *1 23.3,39.2 PMOS
+XM$16 \$12 E \$11 vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $17 r0 *1 27.3,39.2 PMOS
+XM$17 vdd Q \$12 vdd PMOS L=1u W=5.2u AS=7.8p AD=14.56p PS=8.2u PD=16u
+* device instance $18 r0 *1 27.3,48.2 PMOS
+XM$18 vdd E \$3 vdd PMOS L=1u W=5.2u AS=14.56p AD=14.56p PS=16u PD=16u
+* device instance $19 r0 *1 92.7,45.8 PMOS
+XM$19 Q QB vdd vdd PMOS L=1u W=10.4u AS=29.12p AD=29.12p PS=32u PD=32u
+* device instance $23 r0 *1 48.4,17.9 NMOS
+XM$23 \$20 \$9 vss vss NMOS L=1u W=3.4u AS=9.52p AD=2.04p PS=12.4u PD=4.6u
+* device instance $24 r0 *1 50.6,17.9 NMOS
+XM$24 \$14 CKB \$20 vss NMOS L=1u W=3.4u AS=2.04p AD=5.1p PS=4.6u PD=6.4u
+* device instance $25 r0 *1 54.6,17.9 NMOS
+XM$25 \$15 CKP \$14 vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $26 r0 *1 58.6,17.9 NMOS
+XM$26 vss QM \$15 vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $27 r0 *1 62.6,17.9 NMOS
+XM$27 QM \$14 vss vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $28 r0 *1 66.6,17.9 NMOS
+XM$28 QS CKP QM vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $29 r0 *1 70.6,17.9 NMOS
+XM$29 \$17 CKB QS vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $30 r0 *1 74.6,17.9 NMOS
+XM$30 vss QB \$17 vss NMOS L=1u W=3.4u AS=5.1p AD=8.5p PS=6.4u PD=8.4u
+* device instance $31 r0 *1 80.6,17.9 NMOS
+XM$31 \$19 QS vss vss NMOS L=1u W=3.4u AS=8.5p AD=2.21p PS=8.4u PD=4.7u
+* device instance $32 r0 *1 82.9,17.9 NMOS
+XM$32 QB RSTB \$19 vss NMOS L=1u W=3.4u AS=2.21p AD=9.52p PS=4.7u PD=12.4u
+* device instance $33 r0 *1 92.7,17.9 NMOS
+XM$33 Q QB vss vss NMOS L=1u W=3.4u AS=9.52p AD=9.52p PS=12.4u PD=12.4u
+* device instance $34 r0 *1 20.9,8.2 NMOS
+XM$34 vss E \$3 vss NMOS L=1u W=3.4u AS=9.52p AD=10.2p PS=12.4u PD=12.8u
+* device instance $35 r0 *1 5.1,17.9 NMOS
+XM$35 vss \$11 \$9 vss NMOS L=1u W=3.4u AS=9.52p AD=9.52p PS=12.4u PD=12.4u
+* device instance $36 r0 *1 15.3,17.9 NMOS
+XM$36 \$10 D vss vss NMOS L=1u W=3.4u AS=9.52p AD=5.1p PS=12.4u PD=6.4u
+* device instance $37 r0 *1 19.3,17.9 NMOS
+XM$37 \$11 E \$10 vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $38 r0 *1 23.3,17.9 NMOS
+XM$38 \$12 \$3 \$11 vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $39 r0 *1 27.3,17.9 NMOS
+XM$39 vss Q \$12 vss NMOS L=1u W=3.4u AS=5.1p AD=9.52p PS=6.4u PD=12.4u
+* device instance $40 r0 *1 36.4,17.9 NMOS
+XM$40 vss CK CKB vss NMOS L=1u W=3.4u AS=9.52p AD=5.1p PS=12.4u PD=6.4u
+* device instance $41 r0 *1 40.4,17.9 NMOS
+XM$41 CKP CKB vss vss NMOS L=1u W=3.4u AS=5.1p AD=9.52p PS=6.4u PD=12.4u
+.ENDS tr1um_os_sc_11t__EDFFRB

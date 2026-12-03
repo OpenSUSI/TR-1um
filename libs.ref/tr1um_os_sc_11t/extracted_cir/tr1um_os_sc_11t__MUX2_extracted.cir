@@ -1,0 +1,36 @@
+* Created by KLayout
+*** My special header ***
+
+* cell tr1um_os_sc_11t__MUX2
+* pin A
+* pin B
+* pin S
+* pin Y
+* pin vdd
+* pin vss
+.SUBCKT tr1um_os_sc_11t__MUX2 A B S Y vdd vss
+* device instance $1 r0 *1 5.1,50.3 PMOS
+XM$1 \$3 S vdd vdd PMOS L=1u W=5.2u AS=14.56p AD=14.56p PS=16u PD=16u
+* device instance $2 r0 *1 27.3,42.2 PMOS
+XM$2 Y \$5 vdd vdd PMOS L=1u W=11.2u AS=31.36p AD=31.36p PS=28u PD=28u
+* device instance $3 r0 *1 5.1,39.2 PMOS
+XM$3 \$4 A vdd vdd PMOS L=1u W=5.2u AS=14.56p AD=7.8p PS=16u PD=8.2u
+* device instance $4 r0 *1 9.1,39.2 PMOS
+XM$4 \$5 S \$4 vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $5 r0 *1 13.1,39.2 PMOS
+XM$5 \$6 \$3 \$5 vdd PMOS L=1u W=5.2u AS=7.8p AD=7.8p PS=8.2u PD=8.2u
+* device instance $6 r0 *1 17.1,39.2 PMOS
+XM$6 vdd B \$6 vdd PMOS L=1u W=5.2u AS=7.8p AD=15.6p PS=8.2u PD=16.4u
+* device instance $7 r0 *1 5.1,17.9 NMOS
+XM$7 \$4 A vss vss NMOS L=1u W=3.4u AS=9.52p AD=5.1p PS=12.4u PD=6.4u
+* device instance $8 r0 *1 9.1,17.9 NMOS
+XM$8 \$5 \$3 \$4 vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $9 r0 *1 13.1,17.9 NMOS
+XM$9 \$6 S \$5 vss NMOS L=1u W=3.4u AS=5.1p AD=5.1p PS=6.4u PD=6.4u
+* device instance $10 r0 *1 17.1,17.9 NMOS
+XM$10 vss B \$6 vss NMOS L=1u W=3.4u AS=5.1p AD=9.52p PS=6.4u PD=12.4u
+* device instance $11 r0 *1 27.3,17.9 NMOS
+XM$11 Y \$5 vss vss NMOS L=1u W=3.4u AS=9.52p AD=9.52p PS=12.4u PD=12.4u
+* device instance $12 r0 *1 11.5,8.2 NMOS
+XM$12 \$3 S vss vss NMOS L=1u W=3.4u AS=10.2p AD=9.52p PS=12.8u PD=12.4u
+.ENDS tr1um_os_sc_11t__MUX2
