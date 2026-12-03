@@ -16,12 +16,12 @@
  <interpreter>python</interpreter>
  <dsl-interpreter-name/>
  <text>
-# TR-1um: Copyright 2025 OpenSUSI non-profit organaization 
+# TR-1um: Copyright 2025 OpenSUSI non-profit organaization
 #
 # Original version was made by jun1okamura
 # LICENSE: Apache License Version 2.0, January 2004,
 #          http://www.apache.org/licenses/
-# ----- ------ ----- ----- ------ ----- ----- ------ ----- 
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 #
 import sys
 import os
@@ -44,25 +44,29 @@ tr_1um(tech_name)
 print("Loaded TR-1um PCells.")
 
 # directory containing this script
-libraries = [{ "name":         "TR-1um_stdcell", 
+libraries = [{ "name":         "TR-1um_stdcell",
                "description":  "TR-1um standard cells",
                "gds":          "TR-1um_STDCELL.gds"
              },
-             { "name":         "TR-1um_frame",     
+             { "name":         "TR-1um_frame",
                "description":  "TR-1um pad frame",
                "gds":          "TR-1um_frame_25x25.gds"
              },
-             { "name":         "TR-1um_ESD",     
+             { "name":         "TR-1um_ESD",
                "description":  "TR-1um ESD devices",
                "gds":          "TR-1um_ESD.gds"
              },
-             { "name":         "TR-1um_Characters1",     
+             { "name":         "TR-1um_Characters1",
                "description":  "TR-1um Metal1 0-1,A-Z",
                "gds":          "TR-1um_Characters1.gds"
              },
-             { "name":         "TR-1um_Characters2",     
+             { "name":         "TR-1um_Characters2",
                "description":  "TR-1um Metal2 0-1,A-Z",
                "gds":          "TR-1um_Characters2.gds"
+             },
+             { "name":         "tr1um_os_sc_11t",
+               "description":  "TR-1um OpenSUSI standard cells (11-track)",
+               "gds":          "tr1um_os_sc_11t.gds"
              },
             ]
 

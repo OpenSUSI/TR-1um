@@ -1,0 +1,6 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__INV_X1.sch
+.subckt tr1um_os_sc_11t__INV_X1 A Y VDD VSS
+*.PININFO A:I Y:O VSS:B VDD:B
+XM7 Y A VDD VDD PMOS w=10.2u l=1u nrd=0 nrs=0
+XM2 Y A VSS VSS NMOS w=3.4u l=1u nrd=0 nrs=0
+.ends
