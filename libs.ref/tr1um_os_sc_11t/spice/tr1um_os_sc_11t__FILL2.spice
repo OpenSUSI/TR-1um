@@ -1,0 +1,6 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__FILL2.sch
+.subckt tr1um_os_sc_11t__FILL2 VDD VSS
+*.PININFO VSS:B VDD:B
+MM7 VDD VSS VDD VDD PMOS w=15.8u l=3.2u
+MM2 VSS VDD VSS VSS NMOS w=13.1u l=3.2u
+.ends

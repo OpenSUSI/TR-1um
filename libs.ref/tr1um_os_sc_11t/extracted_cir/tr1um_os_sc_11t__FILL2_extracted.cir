@@ -1,0 +1,12 @@
+* Created by KLayout
+*** My special header ***
+
+* cell tr1um_os_sc_11t__FILL2
+* pin vdd
+* pin vss
+.SUBCKT tr1um_os_sc_11t__FILL2 vdd vss
+* device instance $1 r0 *1 5.4,45 PMOS
+XM$1 vdd vss vdd vdd PMOS L=3.2u W=15.8u AS=44.24p AD=44.24p PS=37.2u PD=37.2u
+* device instance $2 r0 *1 5.4,13.05 NMOS
+XM$2 vss vdd vss vss NMOS L=3.2u W=13.1u AS=36.68p AD=36.68p PS=31.8u PD=31.8u
+.ENDS tr1um_os_sc_11t__FILL2

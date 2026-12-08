@@ -4,6 +4,17 @@
 #          http://www.apache.org/licenses/
 # ----- ------ ----- ----- ------ ----- ----- ------ ----- 
 # See: https://www.klayout.de/doc-qt5/manual/lvs_device_extractors.html
+require 'rubygems'
+tool_version = RBA::Application.instance.version.sub(/^KLayout\s+/, "")
+check_version = Gem::Version.new(tool_version) >= Gem::Version.new("0.30.13")
+
+if check_version
+  puts("Klayout version => #{tool_version} (Using recommended API)")
+else
+  # raise "KLayout #{required} or later is required (found #{tool_version})"
+  puts("Klayout version => #{tool_version} (Using older API)")
+end
+
 # Run mode {deep(default), flat}
 if $run_mode == 'flat'
     puts("Setting running mode => flat")
@@ -42,16 +53,28 @@ if $ignore_top_ports_mismatch
 else
     IGNORE_TOP_PORTS_MISMATCH = false
 end
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+# Spice net format {simulation(default), lvs}
+if $spice_format == 'lvs'
+    puts("Setting spice net format => lvs")
+else
+    puts("Setting spice net format => simulation")
+end
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
 
-skip_warnings = true
+skip_warnings = false
+
+NO_COMBINE = $no_combine
+puts "no combine_devices (no_combine=true)" if NO_COMBINE
+
+STRICT_STDCEL_PINS = $strict_stdcel_pins
+puts "Unset equivalent_pins for STDCELL (strict_stdcel_pins=true)" if STRICT_STDCEL_PINS
 
 #----
 # %include ../drc/00_Layers.drc
 # %include ../drc/02_Device.drc
-# %include 03_Combiner.lvs
-# %include 02_Extract.lvs
-# %include 01_Extract.lvs
-### %include 03_Extract.lvs
+# %include 01_Combiner.lvs
+# %include 02_Device.lvs
+# %include 03_Extract.lvs
 # %include 04_Custom.lvs
 # %include 05_Compare.lvs
-### %include test.lvs

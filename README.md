@@ -14,6 +14,7 @@ TR-1um -- openIP62 -- AnagixLoader
        +- Schematic
        +- STDLIB ----- extracted 
        |
+       +- libs.ref -- tr1um_os_sc_11t
        +- libs.tech -- klayout
        |            +- xschem 
        |            +- ngspice
@@ -34,6 +35,21 @@ Final schematic data for 2025/09/24-25 OSS hands-on seminar on Kyushu university
 
 ## STDLIB
 Extracted spice files from **openIP62/IP62/Basic/libraries/xxx.gds** by LVS operation which are including AD/AS/PD/PS information.
+
+## libs.ref
+Imported STDCELLs from [TR-1um_C4004](https://github.com/jun1okamura/TR-1um_C4004/tree/main) with `prefix: tr1um_os_sc_11t`
+
+### Contents
+|                       | Description |
+| -------               | ---------   |
+| - **extracted_cir**   | directory contains KLayout extracted spice net
+| - **gds**             | directory contains GDS file
+| - **lef**             | directory contains LEF file
+| - **lib**             | directory contains liberty file for Yosys Optimization and OpenROAD STA
+| - **simulation**      | directory contains spice files for ngspice
+| - **spice**           | directory contains spice file for KLayout LVS
+| - **verilog**         | directory contains Verilog model file
+| - **xschem**          | directory contains Xschem schematic(.sch) and symbol(.sym) files
 
 ## libs.tech
 **Try to align this to IIC-OSIC-TOOLS pdk directory** 

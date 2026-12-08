@@ -1,0 +1,42 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__MUXDFFRB.sch
+.subckt tr1um_os_sc_11t__MUXDFFRB A B CK RSTB S Q QB VDD VSS
+*.PININFO VDD:B VSS:B CK:I A:I B:I S:I RSTB:I QB:O Q:O
+XMP5 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMN11 CKB CK VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP6 CKP CKB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMN12 CKP CKB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP0 n10 S VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN18 n10 S VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP15 n4 A VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP16 n3 S n4 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN14 n4 n10 n3 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN13 n4 A VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP18 n2 B VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP17 n3 n10 n2 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN15 n3 S n2 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN16 n2 B VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP1 n1 n3 VDD VDD PMOS w=11.2u l=1.0u nrd=0 nrs=0
+XMN17 n1 n3 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP14 n11 n1 VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP13 n8 CKP n11 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN1 n8 CKB n9 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN0 n9 n1 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP10 QM n8 VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN4 QM n8 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP11 n7 QM VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP12 n8 CKB n7 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN2 n8 CKP n7 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN3 n7 QM VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP9 QS CKB QM VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN5 QM CKP QS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP2 QB QS VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMP3 QB RSTB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMN9 QB RSTB n5 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN8 n5 QS VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP7 n6 QB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP8 QS CKP n6 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN6 QS CKB n6 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN7 n6 QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP4 Q QB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMN10 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+.ends

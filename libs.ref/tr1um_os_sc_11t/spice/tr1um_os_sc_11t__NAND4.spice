@@ -1,0 +1,12 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/tr1um_os_sc_11t/xschem/tr1um_os_sc_11t__NAND4.sch
+.subckt tr1um_os_sc_11t__NAND4 A B C D Y VDD VSS
+*.PININFO C:I D:I Y:O VSS:B VDD:B A:I B:I
+MM4 Y D VDD VDD PMOS w=10.2u l=1u
+MM6 Y B VDD VDD PMOS w=10.2u l=1u
+MM7 Y A VDD VDD PMOS w=10.2u l=1u
+MM8 Y C VDD VDD PMOS w=10.2u l=1u
+MM1 Y A net3 VSS NMOS w=3.4u l=1u
+MM2 net2 C net1 VSS NMOS w=3.4u l=1u
+MM3 net3 B net2 VSS NMOS w=3.4u l=1u
+MM5 net1 D VSS VSS NMOS w=3.4u l=1u
+.ends

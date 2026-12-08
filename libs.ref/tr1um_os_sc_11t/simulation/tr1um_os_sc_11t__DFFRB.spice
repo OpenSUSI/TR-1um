@@ -1,0 +1,33 @@
+** sch_path: /home/shr25031/OpenSUSI/TR-1um/libs.ref/xschem/tr1um_os_sc_11t__DFFRB.sch
+.subckt tr1um_os_sc_11t__DFFRB CK D RSTB Q QB VDD VSS
+*.PININFO VDD:B VSS:B CK:I D:I RSTB:I QB:O Q:O
+XMP3 CKB CK VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMN0 CKB CK VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP4 CKP CKB VDD VDD PMOS w=10.4u l=1.0u nrd=0 nrs=0
+XMN1 CKP CKB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP5 n6 D VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP6 n4 CKP n6 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN4 n4 CKB n5 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN3 n5 D VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP9 QM n4 VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN7 QM n4 VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP8 n3 QM VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP7 n4 CKB n3 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN5 n4 CKP n3 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN6 n3 QM VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP10 QS CKB QM VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN8 QM CKP QS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP0 QB QS VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP1 QB RSTB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN12 QB RSTB n1 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN11 n1 QS VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP13 QB QS VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP14 QB RSTB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP12 n2 QB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP11 QS CKP n2 VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN9 QS CKB n2 VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMN10 n2 QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+XMP2 Q QB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMP15 Q QB VDD VDD PMOS w=5.2u l=1.0u nrd=0 nrs=0
+XMN2 Q QB VSS VSS NMOS w=3.4u l=1.0u nrd=0 nrs=0
+.ends
