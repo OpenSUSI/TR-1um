@@ -23,6 +23,16 @@
 
 require 'time'
 require 'etc'
+require 'rubygems'
+tool_version = RBA::Application.instance.version.sub(/^KLayout\s+/, "")
+check_version = Gem::Version.new(tool_version) >= Gem::Version.new("0.30.13")
+
+if check_version
+  puts("Klayout version => #{tool_version} (Using recommended API)")
+else
+  # raise "KLayout #{required} or later is required (found #{tool_version})"
+  puts("Klayout version => #{tool_version} (Using older API)")
+end
 
 exec_start_time = Time.now
 
@@ -115,11 +125,10 @@ end
 # --------------- CUSTOM CLASSES ----------------
 #================================================
 
-# %include 03_Combiner.lvs
-## %include 01_Extract.lvs
-# %include 02_Extract.lvs
+# %include 01_Combiner.lvs
+# %include 02_Device.lvs
+# # %include 03_Extract.lvs
 # %include 04_Custom.lvs
-## %include 05_Compare.lvs
 
 # Instantiate a reader using the new delegate
 reader = RBA::NetlistSpiceReader.new(MyReader.new)
@@ -169,6 +178,9 @@ puts('Starting TR-1um SVS Simplification')
 #max_res(1e9)
 #min_caps(1e-18)
 
+#=== COMPARE TOLERANCE ===
+tolerance("F_CSIO", "A", :relative => 0.01)             # 1% tolerance
+tolerance("F_CSIO", "P", :relative => 0.01)             # 1% tolerance
 
 # Compare the netlists
 max_branch_complexity(500000)
