@@ -179,12 +179,14 @@ puts('Starting TR-1um SVS Simplification')
 #min_caps(1e-18)
 
 #=== COMPARE TOLERANCE ===
-tolerance("F_RS", "W", :relative => 0.01)               # 1% tolerance
-tolerance("F_RS", "L", :relative => 0.01)               # 1% tolerance
-tolerance("F_RR", "W", :relative => 0.01)               # 1% tolerance
-tolerance("F_RR", "L", :relative => 0.01)               # 1% tolerance
-tolerance("F_CSIO", "A", :relative => 0.01)             # 1% tolerance
-tolerance("F_CSIO", "P", :relative => 0.01)             # 1% tolerance
+if $non_exact_param
+  tolerance("F_RS", "W", :relative => 0.01)               # 1% tolerance
+  tolerance("F_RS", "L", :relative => 0.01)               # 1% tolerance
+  tolerance("F_RR", "W", :relative => 0.01)               # 1% tolerance
+  tolerance("F_RR", "L", :relative => 0.01)               # 1% tolerance
+  tolerance("F_CSIO", "A", :relative => 0.01)             # 1% tolerance
+  tolerance("F_CSIO", "P", :relative => 0.01)             # 1% tolerance
+end
 
 # Compare the netlists
 max_branch_complexity(500000)
