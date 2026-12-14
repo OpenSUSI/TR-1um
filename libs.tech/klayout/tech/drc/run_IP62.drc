@@ -32,9 +32,9 @@ if !is_gui && report_target.to_s.strip.empty?
 end
 
 if report_target
-  report("TR-1um DRC(Drawing)", report_target)
+  report("TR-1um DRC(MASK)", report_target)
 else
-  report("TR-1um DRC(Drawing)")
+  report("TR-1um DRC(MASK)")
 end
 
 #----
