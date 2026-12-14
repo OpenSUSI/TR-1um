@@ -16,7 +16,7 @@ Released the standard cell library for the **Tokai Rika 1 µm CMOS technology**.
 
 **The input pin order for the Basic Logic Gates is aligned with the IHP-sg13g2 and Skywater-sky130 PDKs: from VDD to VSS direction: `{A, B, C, ...}`**
 
-(Reference)[https://github.com/OpenSUSI/TR-1um/issues/145]
+👉 [Reference Issues#145](https://github.com/OpenSUSI/TR-1um/issues/145)
 
 ## 1. Changes for Release
 
