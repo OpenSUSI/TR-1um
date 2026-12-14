@@ -1,7 +1,14 @@
-* simulator lang=spectre
+.param daunit=12.96p
+.param dpunit=14.40u
 
 * // model DN ////////////////////////////////////////
+.subckt DNx a c
+.param A=daunit P=dpunit Area='A/daunit' Pj='P/dpunit'
+D1 a c DN Area=Area Pj=Pj
+.ends DNx
+
 .model DN D tnom=27
++ Area    =1.0            Pj      =1.0
 + is      =1.0e-17        rs      =47.59     cj      =2.76e-17
 + cjsw    =1.17e-17    imax    =10    imelt   =10    xti=0.492    n=1.00129    ikf=4.051e-5  bv=14.45  ibv=1.0e-6
 
@@ -11,6 +18,11 @@
 * cjsw    =1.17e-17    imax    =10    imelt   =10    xti=0.492    n=1.00129    ikf=4.051e-5  bv=14.45  ibv=1.0e-6
 
 * // model DP ////////////////////////////////////////
+.subckt DPx a c
+.param A=daunit P=dpunit Area='A/daunit' Pj='P/dpunit'
+D1 a c DP Area=Area Pj=Pj
+.ends DPx
+
 .model DP D tnom=27
 + is      =2.3431e-18      rs      =33.71    cj      =4.79e-17
 + cjsw    =3.91e-17       imax    =10   imelt   =10   xti=1.0611  n=1.00066  ik=1.619e-4  bv=10.35  ibv=1.0e-6
