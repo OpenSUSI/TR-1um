@@ -16,7 +16,7 @@ Explains how to use the TR-1um DRC (Design Rule Check) rule decks for the OpenSU
       - [2. Mask Layer DRC (IP62 Sign-Off Flow)](#2-mask-layer-drc-ip62-sign-off-flow)
       - [3. Mask Data Preparation (MDP Export)](#3-mask-data-preparation-mdp-export)
       - [4. Tiled Multi-Threaded DRC](#4-tiled-multi-threaded-drc)
-      - [DRC Outputs & Visualization](#drc-outputs--visualization)
+      - [DRC Outputs, Exit Codes & Visualization](#drc-outputs-exit-codes--visualization)
     - [GUI](#gui)
   - [Rule Decks & Categories](#rule-decks--categories)
     - [Drawing Layer Rule Categories (Cat-1 to Cat-9)](#drawing-layer-rule-categories-cat-1-to-cat-9)
@@ -61,6 +61,7 @@ The TR-1um PDK provides two complementary verification flows:
  ┣ 📜 02_Device.drc                Derived device layers (MOSFET, diode, resistor, pad)
  ┣ 📜 03_Electrical.drc            Substrate tie-down, ESD, and floating-gate checks
  ┣ 📜 04_TapeOut.drc               Tape-out matching rules
+ ┣ 📜 MDP_TR-1um_to_IP62.py        Python CLI utility for automated MDP export
  ┣ 📜 drc.lydrc                    KLayout macro definition for Drawing DRC (Tools menu)
  ┣ 📜 drc_IP62.lydrc               KLayout macro definition for IP62 Mask DRC (Tools menu)
  ┣ 📜 run.drc                      Top-level DRC deck for Drawing layers
@@ -116,6 +117,11 @@ You can execute the TR-1um DRC either via the command-line interface ([CLI](#cli
 
 KLayout executes DRC decks in batch mode using the `-b` (batch) and `-r` (run script) flags. Configuration parameters are passed at runtime using `-rd <key>=<value>`.
 
+Both `run.drc` and `run_IP62.drc` feature automated batch verification and standard exit codes, making them ideal for CI/CD pipelines and headless scripts:
+- **Exit Code `0`**: DRC clean (0 violations detected).
+- **Exit Code `1`**: DRC failed (violations detected, e.g. `DRC FAILED: X violations detected in <report>.lyrdb`), or layout loading error (e.g., layout contains multiple top cells without `-rd top_cell` specified).
+- **Default Report Generation**: In batch mode, if `-rd report=<file>` is omitted, the report automatically defaults to `<input_basename>.lyrdb` (e.g., `my_design.gds` generates `my_design.lyrdb`).
+
 #### 1. Drawing Layer DRC (Standard Flow)
 
 The main Drawing Layer DRC deck is `run.drc`. It checks geometric and electrical design rules on the simplified designer layers.
@@ -123,27 +129,32 @@ The main Drawing Layer DRC deck is `run.drc`. It checks geometric and electrical
 ```bash
 klayout -b -r run.drc \
   -rd input=<path_to_layout.gds> \
-  -rd report=<output_report.lyrdb> \
   [-rd top_cell=<top_cell_name>] \
+  [-rd report=<output_report.lyrdb>] \
   [-rd skip_warnings=true]
 ```
 
-**Parameters:**
+**Parameters (`run.drc`):**
 
-| Variable | Description | Default |
-| :--- | :--- | :--- |
-| `input` | Path to the input GDSII / OASIS layout file. | *(Required)* |
-| `report` | Path to the output KLayout DRC report database (`.lyrdb`). | `TR-1um DRC(Drawing)` |
-| `top_cell` | Name of the top-level cell to inspect. | Auto-detected top cell |
-| `skip_warnings` | Set to `true` to disable warning-level checks (e.g. ESD tie-down warnings). | `false` |
+| Parameter | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `input` | Path | *(Required)* | Path to the input GDSII / OASIS layout file. |
+| `top_cell` | String | Auto-detected | Name of the top-level cell to verify. Auto-detected if layout has a single top cell; if multiple top cells exist, specify `-rd top_cell=<cell_name>`. |
+| `report` | Path | `<input_basename>.lyrdb` | Path to the output KLayout DRC report database (`.lyrdb`). In batch mode, defaults to `<input_basename>.lyrdb` (or `drc.lyrdb` if input is unnamed). In GUI mode, defaults to an in-memory database. |
+| `skip_warnings` | Boolean | `false` | When set to `true`, disables warning-level checks (e.g., ESD PMOS/NMOS tie-down warnings). |
 
-**Example:**
+**Examples:**
 
 ```bash
+# Minimal invocation (automatically generates my_design.lyrdb and exits with 0 or 1):
+klayout -b -r run.drc -rd input=my_design.gds
+
+# Full invocation with explicit top cell, custom report path, and warnings disabled:
 klayout -b -r run.drc \
   -rd input=my_design.gds \
   -rd top_cell=my_top_cell \
-  -rd report=my_design_drc.lyrdb
+  -rd report=my_design_drc.lyrdb \
+  -rd skip_warnings=true
 ```
 
 #### 2. Mask Layer DRC (IP62 Sign-Off Flow)
@@ -153,13 +164,25 @@ To verify physical mask layouts adhering to the Tokai Rika IP62 mask format, exe
 ```bash
 klayout -b -r run_IP62.drc \
   -rd input=<path_to_mask_layout.gds> \
-  -rd report=<output_report.lyrdb> \
-  [-rd top_cell=<top_cell_name>]
+  [-rd top_cell=<top_cell_name>] \
+  [-rd report=<output_report.lyrdb>]
 ```
 
-**Example:**
+**Parameters (`run_IP62.drc`):**
+
+| Parameter | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `input` | Path | *(Required)* | Path to the input mask-level GDSII / OASIS file. |
+| `top_cell` | String | Auto-detected | Name of the top-level cell to verify. If multiple top cells exist, specify `-rd top_cell=<cell_name>`. |
+| `report` | Path | `<input_basename>.lyrdb` | Path to the output KLayout DRC report database (`.lyrdb`). In batch mode, defaults to `<input_basename>.lyrdb`. |
+
+**Examples:**
 
 ```bash
+# Minimal invocation (automatically generates my_design_mask.lyrdb):
+klayout -b -r run_IP62.drc -rd input=my_design_mask.gds
+
+# Explicit top cell and report file:
 klayout -b -r run_IP62.drc \
   -rd input=my_design_mask.gds \
   -rd top_cell=my_top_cell \
@@ -177,6 +200,14 @@ klayout -b -r run_mdp.drc \
   [-rd cellname=<top_cell_name>]
 ```
 
+**Parameters (`run_mdp.drc`):**
+
+| Parameter | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `input` | Path | *(Required)* | Path to the input Drawing Layer GDSII layout. |
+| `output` | Path | *(Required)* | Path for the generated IP62 Mask Layer GDSII layout. |
+| `cellname` | String | Auto-detected | Top cell name to convert. |
+
 **Example:**
 
 ```bash
@@ -185,6 +216,25 @@ klayout -b -r run_mdp.drc \
   -rd output=my_design_mask.gds \
   -rd cellname=my_top_cell
 ```
+
+##### Command Utility: `MDP_TR-1um_to_IP62.py`
+
+Alternatively, you can use the command-line utility `MDP_TR-1um_to_IP62.py` (located in the current DRC directory) to automate the MDP export process:
+
+```bash
+# Syntax:
+# python3 MDP_TR-1um_to_IP62.py <RFILE> <INPUT_GDS> <OUTPUT_GDS> --top <TOPCELL>
+
+python3 MDP_TR-1um_to_IP62.py \
+  run_mdp.drc \
+  my_design_drawing.gds \
+  my_design_mask.gds \
+  --top my_top_cell
+```
+
+This Python script runs KLayout in batch mode (`klayout -b -r ...`), automatically setting the required `cellname`, `input`, and `output` parameters, and validates the command execution.
+
+Once generated, the resulting mask layout can be verified against the foundry sign-off rules using the IP62 Mask Layer DRC deck (`run_IP62.drc`).
 
 #### 4. Tiled Multi-Threaded DRC
 
@@ -204,8 +254,15 @@ klayout -b -r run_tile.drc \
   -rd output=full_chip_drc.lyrdb
 ```
 
-#### DRC Outputs & Visualization
+#### DRC Outputs, Exit Codes & Visualization
 
+##### Exit Status in Batch Mode
+When running in batch mode (`-b`), both `run.drc` and `run_IP62.drc` report the execution outcome directly through process return codes and standard streams:
+- **Success (`exit 0`)**: Layout is clean with 0 violations. Outputs `DRC PASSED: Clean (0 violations). Report written to <report>.lyrdb`.
+- **Violations Detected (`exit 1`)**: Rule violations were found. Outputs `DRC FAILED: <count> violations detected in <report>.lyrdb` to `stderr`.
+- **Error (`exit 1`)**: Uninitialized report database or layout loading issue (such as ambiguous multiple top cells).
+
+##### Inspecting Violation Markers
 The DRC process generates a standard KLayout Layout Report Database file (`.lyrdb`). You can inspect and navigate errors in KLayout using:
 
 ```bash

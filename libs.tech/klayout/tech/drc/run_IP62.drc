@@ -1,24 +1,42 @@
 #
 # TR-1um DRC header template for KLayout macro generation
-# TR-1um: Copyright 2025 OpenSUSI non-profit organaization 
-## Original version was made by jun1okamura from TokaiRika's document 
+# TR-1um: Copyright 2025 OpenSUSI non-profit organaization
+## Original version was made by jun1okamura from TokaiRika's document
 # LICENSE: Apache License Version 2.0, January 2004,
 #          http://www.apache.org/licenses/
-# ----- ------ ----- 
+# ----- ------ -----
 # warning_rep = new_report("TR-1um DRC(warning)", "warning.lyrdb")
-if $input 
+if $input
+  begin
     if $top_cell
-        source($input, $top_cell)
+      source($input, $top_cell)
     else
-        source($input)
+      source($input)
     end
+  rescue RuntimeError => e
+    if e.message.include?("multiple top cells")
+      puts "Layout contains multiple top cells: use -rd top_cell=<cell_name> to specify"
+    else
+      puts "Error loading layout: #{e.message}"
+    end
+    exit 1
+  end
 end
-#
-if $report
-    report("TR-1um DRC(MASK)", $report)
+
+is_gui = !RBA::Application.instance.main_window.nil?
+
+# If batch mode and no report specified, provide a default file
+report_target = $report
+if !is_gui && report_target.to_s.strip.empty?
+  report_target = $input ? "#{File.basename($input, '.*')}.lyrdb" : "drc.lyrdb"
+end
+
+if report_target
+  report("TR-1um DRC(Drawing)", report_target)
 else
-    report("TR-1um DRC(MASK)")
+  report("TR-1um DRC(Drawing)")
 end
+
 #----
 # %include IP62/00_Layers.drc
 # %include IP62/01_Basics.drc
@@ -32,4 +50,33 @@ end
 # %include IP62/09_Check.drc
 # %include IP62/10_TapeOut.drc
 
-#----
+# -------------------------------------------------------------
+# Batch Mode Verification & Exit Status Handling:
+# - GUI mode: Skipped to keep KLayout open and show violations in Marker Browser.
+# - Batch mode (-b):
+#     * Rejects missing report databases (aborted/uninitialized runs).
+#     * Enforces -rd report=<file> so violations can be inspected and debugged.
+#     * Exits with code 1 if violations exist, code 0 if clean.
+# -----------------------------------------------------------------------------
+
+is_gui = !RBA::Application.instance.main_window.nil?
+
+unless is_gui
+  out = instance_variable_get(:@def_output)
+  rdb = out ? out.instance_variable_get(:@rdb) : nil
+  file_name = out ? out.instance_variable_get(:@file_name) : nil
+
+  if rdb.nil?
+    STDERR.puts "DRC ERROR: Report database was not initialized."
+    exit 1
+  elsif file_name.to_s.strip.empty?
+    STDERR.puts "DRC ERROR: In batch mode, a report file must be specified (-rd report=<path>.lyrdb)."
+    exit 1
+  elsif rdb.num_items > 0
+    STDERR.puts "DRC FAILED: #{rdb.num_items} violations detected in #{file_name}."
+    exit 1
+  else
+    puts "DRC PASSED: Clean (0 violations). Report written to #{file_name}."
+    exit 0
+  end
+end

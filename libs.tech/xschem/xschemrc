@@ -633,6 +633,17 @@ if {[info exists env(PDK_ROOT)]} {
   }
 }
 
+###########################################################################
+#### Allow xschem to execute scripts embedded in schematics
+###########################################################################
+## WARNING:
+##  Allowing script execution is a potential security vulnerability,
+##  Do in only for schematics obtained from trusted sources.
+## To avoid this message, set 'yes' to permanently ENABLE scipts,
+## or set it to 'no' to permanently DISABLE scripts.
+## The default setting is 'ask'
+set xschem_execute_scripts yes
+
 #array unset dircolor
 #set dircolor(IP62LIB$) blue
 #set toolbar_visible 1 ;# Tool bar

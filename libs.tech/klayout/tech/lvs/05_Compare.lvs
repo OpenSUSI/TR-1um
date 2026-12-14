@@ -11,12 +11,16 @@
 #
 if $extracted
     Lay_file = $extracted
+elsif $report && !$report.to_s.strip.empty?
+    Lay_file = File.join(File.dirname($report.to_s.strip), source.cell_name + ".extracted")
 else
     Lay_file = source.cell_name + ".extracted"
 end
 #
 if $circuit
     Sch_file = $circuit
+elsif $schematic
+    Sch_file = $schematic
 else
     Sch_file = "simulation/" + source.cell_name + ".spice"
 end
@@ -114,12 +118,14 @@ else
     #------------- COMPARISON RESULTS ---------------
     #================================================
     if ! success
-        puts('xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
-        puts("ERROR : Netlists don't match")
-        puts('xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+        STDERR.puts('xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+        STDERR.puts("ERROR : Netlists don't match")
+        STDERR.puts('xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+        exit 1
     else
         puts('==========================================')
         puts('INFO : Congratulations! Netlists match.')
         puts('==========================================')
+        exit 0
     end
 end

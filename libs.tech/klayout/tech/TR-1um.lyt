@@ -6,7 +6,6 @@
  <dbu>0.001</dbu>
  <default-grids/>
  <base-path/>
- <original-base-path>~/.klayout/salt/TR-1um/tech/</original-base-path>
  <layer-properties_file>TR-1um.lyp</layer-properties_file>
  <add-other-layers>true</add-other-layers>
  <reader-options>
