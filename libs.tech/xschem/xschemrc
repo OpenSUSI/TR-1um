@@ -102,7 +102,7 @@
 ###########################################################################
 #### DIRECTORY WHERE SIMULATIONS, NETLIST AND SIMULATOR OUTPUTS ARE PLACED
 ###########################################################################
-#### If unset $USER_CONF_DIR/simulations is assumed (normally ~/.xschem/simulations) 
+#### If unset $USER_CONF_DIR/simulations is assumed (normally ~/.xschem/simulations)
 # set netlist_dir $env(HOME)/.xschem/simulations
 
 #### if this is set to '1' netlists and simulations will go into a simulation/ folder
@@ -111,6 +111,22 @@
 #### inside the directory containing the top level schematic.
 #### Default: not set (0).
 # set local_netlist_dir 1
+
+set netlist_dir $env(PWD)/simulation    ;#For TR-1um
+if {! [file isdirectory $netlist_dir]} {
+    file mkdir $netlist_dir
+}
+set local_netlist_dir 1
+# set Simulation->LVS->[LVS netlist]
+set lvs_netlist 0
+# set Simulation->LVS->[Set 'lvs_ignore' variable]
+set lvs_ignore 0
+# set Simulation->LVS->[Top lelve is a .subckt]
+set top_is_subckt 0
+# set Simulation->LVS->[Upper case .SUBCKT and .ENDS]
+set uppercase_subckt 0
+# set Simulation->LVS->[use 'spiceprefix' attribute]
+set spiceprefix 1
 
 ###########################################################################
 #### NETLIST AND HIERARCHICAL PRINT EXCLUDE PATTERNS
@@ -659,17 +675,3 @@ set xschem_execute_scripts yes
 #set persistent_command 1 ;# continue wiring
 #set bespice_listen_port 2022
 
-#### if this is set to '1' netlists and simulations will go into a simulation/ folder
-#### inside the directory containing the top level schematic. Default: not set (0)
-set local_netlist_dir 1
-
-# set Simulation->LVS->[LVS netlist]
-set lvs_netlist 0
-# set Simulation->LVS->[Set 'lvs_ignore' variable]
-set lvs_ignore 0
-# set Simulation->LVS->[Top lelve is a .subckt]
-set top_is_subckt 1
-# set Simulation->LVS->[Upper case .SUBCKT and .ENDS]
-set uppercase_subckt 0
-# set Simulation->LVS->[use 'spiceprefix' attribute]
-set spiceprefix 1
