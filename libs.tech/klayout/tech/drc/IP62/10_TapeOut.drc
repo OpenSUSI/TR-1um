@@ -208,3 +208,8 @@ ercsio16_1 = (pol & dlcsio) ^ (cl  & dlcsio)
 ercsio16_2 = (nsd & dlcsio) ^ (cl  & dlcsio)
 ERCSIO16 = (ercsio16_0 + ercsio16_1 + ercsio16_2).merged
 ERCSIO16.output('ERCSIO16:CSIO SG-NSD-CL UNMATCH ER')
+
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# ERRR36:SG(RR) ON CONT ER
+# ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(CONT & SG & DLRR).output("ERRR36:SG(RR) ON CONT ER")   # Issues #127 2026-10-17
