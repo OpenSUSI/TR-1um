@@ -65,4 +65,4 @@ AARR.drc( primary.edges.count != 8 ).output("ERR04: L(RR) shape NOT Octagon")   
 #
 (AARR.extents).drc( enclosed(SG.holes,projection) != 1.0).output("ERR03: L(RR) enclosed SG != 1.0")   # AARR to SG enclose
 #
-
+(CONT & SG & DLRR).output("ERRR36:SG(RR) ON CONT ER")   # Issues #127 2026-10-17
