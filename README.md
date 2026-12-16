@@ -4,7 +4,9 @@ The TR-1um Open Source PDK project, a new NDA-Free PDK ecosystem in Japan, is su
 
 The original document and the DRC/LVS runsets are deliverable as-is by Tokai Rika. Yet, the OpenSUSI proposes new PDK package development based on the Drawing layer + MDP (Mask Development Preparation) procedure. Please see [Manifest](Document/Manifesto.md).
 
-**We welcome your feedback and advice.** We are also planning the Shuttle service once any budgets are in place.
+**We welcome your feedback and advice.**
+
+We are also preparing the **AI-assisted Shuttle service** [OpenSUSI-MPW(2027)](https://github.com/OpenSUSI/TR-1um_MPW_template_2027).
 
 # TR-1um Directory Structure 
 ```
