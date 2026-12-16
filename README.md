@@ -8,13 +8,11 @@ The original document and the DRC/LVS runsets are deliverable as-is by Tokai Rik
 
 # TR-1um Directory Structure 
 ```
-TR-1um -- openIP62 -- AnagixLoader
-       |           +- IP62
-       +- GDSII
-       +- Schematic
+TR-1um -- openIP62  -- AnagixLoader
+       |            +- IP62
        +- STDLIB ----- extracted 
        |
-       +- libs.ref -- tr1um_os_sc_11t
+       +- libs.ref  -- tr1um_os_sc_11t
        +- libs.tech -- klayout
        |            +- xschem 
        |            +- ngspice
