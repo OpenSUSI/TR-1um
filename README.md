@@ -10,8 +10,7 @@ The original document and the DRC/LVS runsets are deliverable as-is by Tokai Rik
 ```
 TR-1um -- openIP62  -- AnagixLoader
        |            +- IP62
-       +- STDLIB ----- extracted 
-       |
+       +- STDLIB    -- LogicCells
        +- libs.ref  -- tr1um_os_sc_11t
        +- libs.tech -- klayout
        |            +- xschem 
@@ -39,12 +38,11 @@ Imported STDCELLs from [TR-1um_C4004](https://github.com/jun1okamura/TR-1um_C400
 | - **lef**             | directory contains LEF file
 | - **lib**             | directory contains liberty file for Yosys Optimization and OpenROAD STA
 | - **simulation**      | directory contains spice files for ngspice
-| - **spice**           | directory contains spice file for KLayout LVS
+| - **spice**           | directory contains spice files for KLayout LVS
 | - **verilog**         | directory contains Verilog model file
 | - **xschem**          | directory contains Xschem schematic(.sch) and symbol(.sym) files
 
-## libs.tech
-**Try to align this to IIC-OSIC-TOOLS pdk directory** 
+## libs.tech 
 
 Currently working directry for Open Source Silicon community to exchange new idea and **drc** and **lvs** directories are active for KLayout DRC/LVS runset development. **TR-1um.lyp** is KLayout layer file for both **DRC** and **LVS**.
 Also Xschem symbol library development is ongoing. 
@@ -52,9 +50,9 @@ Also Xschem symbol library development is ongoing.
 ### Contents
 |                 | Description |
 | -------         | ---------   |
-| - **klayout**   | directory contain KLayout (DRC/LVS/PCells)
-| - **ngspice**   | directory is tentativly a symbolic link to the originals.
-| - **xschem**    | directory contain symbol library which under development.
+| - **klayout**   | directory contains KLayout (DRC/LVS/PCells) technology files
+| - **ngspice**   | directory contains ngspice models
+| - **xschem**    | directory contains symbol and schematic libraries
 
 ## Tools
 
