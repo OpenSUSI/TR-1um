@@ -27,12 +27,6 @@ Since the original DRC cannot check a full-custom layout, such as Standard Cell 
 ## openIP62 (AS-IS)
 The directory contains the original PDKs provided by [**Tokai Rika**](https://tr-semicon.tokai-rika.co.jp/foundry-service). It includes two main subdirectories: **AnagixLoader** and **IP62**. Detailed documentation and installation manuals (in Japanese) can be found in: **openIP62/IP62/Technology/doc**
 
-## GDSII
-Final GDSII data for 2025/09/24-25 OSS hands-on seminar on Kyushu university.
-
-## Schematic
-Final schematic data for 2025/09/24-25 OSS hands-on seminar on Kyushu university.
-
 ## STDLIB
 Extracted spice files from **openIP62/IP62/Basic/libraries/xxx.gds** by LVS operation which are including AD/AS/PD/PS information.
 
