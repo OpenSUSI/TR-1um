@@ -3,4 +3,4 @@ set num_threads=4
 * assert BSIM compatibility mode with "nf" vs. "W"
 set ngbehavior=hsa
 * "nomodcheck" speeds up loading time, but may miss out of range devices or parameter typos
-# set ng_nomodcheck
+* set ng_nomodcheck
