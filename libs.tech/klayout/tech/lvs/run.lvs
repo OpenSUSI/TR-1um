@@ -25,12 +25,21 @@ else
 end
 # ----- ------ ----- ----- ------ ----- ----- ------ ----- 
 # Define Top Cell
-if $input 
+if $input
+  begin
     if $top_cell
-        source($input, $top_cell)
+      source($input, $top_cell)
     else
-        source($input)
+      source($input)
     end
+  rescue RuntimeError => e
+    if e.message.include?("multiple top cells")
+      puts "Layout contains multiple top cells: use -rd top_cell=<cell_name> to specify"
+    else
+      puts "Error loading layout: #{e.message}"
+    end
+    exit 1
+  end
 end
 # ----- ------ ----- ----- ------ ----- ----- ------ ----- 
 # Extract Netlist Only

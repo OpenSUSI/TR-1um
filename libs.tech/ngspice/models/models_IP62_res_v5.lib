@@ -2,9 +2,6 @@
 * /// models_IP62_res_v5  ///
 * /// 2025.08.19 ARAKAWA Natsuki ///
 
-* simulator lang=spectre
-
-
 *//// RR  ////////////////////////////////////////////////////////////////////////
 
 .subckt F_RR PLUS MINUS SUB

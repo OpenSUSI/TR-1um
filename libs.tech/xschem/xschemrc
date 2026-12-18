@@ -102,7 +102,7 @@
 ###########################################################################
 #### DIRECTORY WHERE SIMULATIONS, NETLIST AND SIMULATOR OUTPUTS ARE PLACED
 ###########################################################################
-#### If unset $USER_CONF_DIR/simulations is assumed (normally ~/.xschem/simulations) 
+#### If unset $USER_CONF_DIR/simulations is assumed (normally ~/.xschem/simulations)
 # set netlist_dir $env(HOME)/.xschem/simulations
 
 #### if this is set to '1' netlists and simulations will go into a simulation/ folder
@@ -111,6 +111,22 @@
 #### inside the directory containing the top level schematic.
 #### Default: not set (0).
 # set local_netlist_dir 1
+
+set netlist_dir $env(PWD)/simulation    ;#For TR-1um
+if {! [file isdirectory $netlist_dir]} {
+    file mkdir $netlist_dir
+}
+set local_netlist_dir 1
+# set Simulation->LVS->[LVS netlist]
+set lvs_netlist 0
+# set Simulation->LVS->[Set 'lvs_ignore' variable]
+set lvs_ignore 0
+# set Simulation->LVS->[Top lelve is a .subckt]
+set top_is_subckt 0
+# set Simulation->LVS->[Upper case .SUBCKT and .ENDS]
+set uppercase_subckt 0
+# set Simulation->LVS->[use 'spiceprefix' attribute]
+set spiceprefix 1
 
 ###########################################################################
 #### NETLIST AND HIERARCHICAL PRINT EXCLUDE PATTERNS
@@ -633,9 +649,29 @@ if {[info exists env(PDK_ROOT)]} {
   }
 }
 
+# Point to actual ngspice directory
+set LIB "$env(PDK_ROOT)/$env(PDK)/libs.tech/ngspice/models"
+
+# Fallback if PDK_ROOT / PDK are not set
+if {![info exists env(PDK_ROOT)]} {
+  set LIB [file normalize [file dirname [info script]]/../ngspice/models]
+}
+
+###########################################################################
+#### Allow xschem to execute scripts embedded in schematics
+###########################################################################
+## WARNING:
+##  Allowing script execution is a potential security vulnerability,
+##  Do in only for schematics obtained from trusted sources.
+## To avoid this message, set 'yes' to permanently ENABLE scipts,
+## or set it to 'no' to permanently DISABLE scripts.
+## The default setting is 'ask'
+set xschem_execute_scripts yes
+
 #array unset dircolor
 #set dircolor(IP62LIB$) blue
 #set toolbar_visible 1 ;# Tool bar
 #set tabbed_interface 1 ;# Tabbed windows
 #set persistent_command 1 ;# continue wiring
 #set bespice_listen_port 2022
+

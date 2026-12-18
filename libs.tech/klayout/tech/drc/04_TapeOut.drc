@@ -88,7 +88,7 @@ ml2.space(2.0.um).polygons.merged.output("ER0047:M2 SP ER 2.0")
 ml1over10 = ml1.sized(-5.0.um).sized(5.0.um)
 # ml1over10.output("[Debug]ml1over10")
 ml1.separation(ml1over10, 2.0.um, transparent, without_touching_edges, without_touching_corners).output("ER1402:M1(W10OVER & MIX) SP ER 2.0")
-# ml1over10.space(2.0.um).output("ER1402:M1(W10OVER & MIX) SP ER 2.0")  # Not checked by Assura
+# ml1over10.space(2.0.um).output("ER1402:M1(W10OVER & MIX) SP ER 2.0")  # Not checked by TokaiRika sign-off rule
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # ER1811:PAD M1-TC ENC ER 15.0
@@ -124,7 +124,7 @@ sidemetal1 = ml1.overlapping(chipring)
 sidemetal2 = ml2.overlapping(chipring)
 sidemetal = sidemetal1 | sidemetal2
 
-er1903_1 = ml1 - sidemetal - dlcsio # Assura rules flag CSIO metal
+er1903_1 = ml1 - sidemetal - dlcsio # TokaiRika sign-off rule flags CSIO metal
 er1903_2 = er1903_1 - pro
 er1903_3 = er1903_2.sized(-22.5.um)
 er1903 = er1903_3.sized(22.5.um)

@@ -196,7 +196,8 @@ port_check_result = flag_missing_ports
 # Check result
 if svs_result && port_check_result
     print("Schematic-vs-Schematic comparison PASSED.")
+    exit 0
 else
-    print("Mismatch found. Generating report...")
+    STDERR.puts "Mismatch found. Generating report..."
+    exit 1
 end
-

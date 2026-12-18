@@ -70,7 +70,7 @@ libraries = [{ "name":         "TR-1um_stdcell",
              },
             ]
 
-library_path = os.path.join(os.path.dirname(tech_dir), "libraries")
+library_path = os.path.join(os.path.dirname(tech_dir), "tr1um-libraries")
 
 for library in libraries:
     lib = pya.Library()
