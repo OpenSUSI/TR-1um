@@ -628,8 +628,6 @@ set spiceprefix 1
 
 set XSCHEM_LIBRARY_PATH {}
 
-set LIB "$env(PDK_ROOT)/$env(PDK)/libs.tech/spice/models"
-
 append XSCHEM_LIBRARY_PATH ":${XSCHEM_SHAREDIR}/xschem_library"
 append XSCHEM_LIBRARY_PATH ":${XSCHEM_SHAREDIR}/xschem_library/devices"
 append XSCHEM_LIBRARY_PATH ":$env(PDK_ROOT)/$env(PDK)/libs.tech/xschem"
