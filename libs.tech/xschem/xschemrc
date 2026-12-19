@@ -648,8 +648,11 @@ if {[info exists env(PDK_ROOT)]} {
 }
 
 # Point to actual ngspice directory
-set LIB "$env(PDK_ROOT)/$env(PDK)/libs.tech/ngspice/models"
+set NGSPICE_ROOT "$env(PDK_ROOT)/$env(PDK)/libs.tech/ngspice"
+set env(SPICE_USERINIT_DIR) [file normalize ${NGSPICE_ROOT}]
+puts stderr "SPICE_USERINIT_DIR=$env(SPICE_USERINIT_DIR)"
 
+set LIB "${NGSPICE_ROOT}/models"
 # Fallback if PDK_ROOT / PDK are not set
 if {![info exists env(PDK_ROOT)]} {
   set LIB [file normalize [file dirname [info script]]/../ngspice/models]
