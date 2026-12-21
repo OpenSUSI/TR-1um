@@ -1,31 +1,30 @@
-/* TR-1um (IP62) 標準セルライブラリ — Liberty
+/* TR-1um (IP62) Standard Cell Library — Liberty
  *
- * <APRtools>/char/mklib.py が char/*.json から自動生成。手で編集しないこと。
- * 元データは KLayout が DRC/LVS クリーンなレイアウトから抽出した
- * ネットリスト (lef/extracted/*.extracted) を ngspice (BSIM3 level49) で
- * 特性化したもの。拡散の実面積・周長 (AS/AD/PS/PD) を含む。
- * 回路の正しさは真理値表 140 点 / 順序 79 点 / TAP・FILL 全数で確認済み。
+ * Automatically generated from char/*.json by <APRtools>/char/mklib.py.
+ * Do not edit manually.
+ * The source data was characterized using ngspice (BSIM3 level49) from
+ * netlists (lef/extracted/*.extracted) extracted by KLayout from
+ * DRC/LVS-clean layouts, including actual diffusion area and perimeter
+ * (AS/AD/PS/PD).
+ * Circuit functionality has been verified against 140 truth table points,
+ * 79 sequential points, and all TAP/FILL cells.
  *
- * 遅延が負の升目が 2 つある (NAND3 C->Y / NAND4 D->Y の 16ns 入力・10fF)。
- * 鈍い入力を軽い負荷で受けると、入力が 50% を通る前に出力が 50% を通る。
- * 測定どおりの物理的な値なので、丸めていない。
+ * There are 2 grid cells with negative delay (NAND3 C->Y / NAND4 D->Y at
+ * 16ns input / 10fF load).
+ * When a slow input drives a light load, the output crosses 50% before the
+ * input crosses 50%.
+ * Since these are physical values as measured, they have not been rounded.
  *
- * コーナー: typical / 5.0V / 25degC （PDK に ss/ff のモデルが無いので 1 本のみ）
- * 遅延の測定点: 入力 50% -> 出力 50%
- * 遷移の測定点: 20% -> 80%
- * 単位: 時間 ns / 容量 fF / 面積 um^2
+ * Corner: typical / 5.0V / 25degC (Only 1 corner since the PDK lacks ss/ff
+ * models)
+ * Delay measurement points: Input 50% -> Output 50%
+ * Transition measurement points: 20% -> 80%
+ * Units: Time ns / Capacitance fF / Area um^2
  *
- * OSS_ESD_5V_DIO の 3 ステートアークの測定条件:
- *   enable  遅延 HIZ 50% -> PAD 50%。PAD は 1Mohm で逆レールに置いてから。
- *           遷移は PAD の 20-80%（逆レールから駆動レールへのフルスイング）。
- *   disable 遅延 HIZ 50% -> 駆動電流が 100uA を切るまで。PAD を VDD/2 の
- *           電圧源で押さえて電流で判定するので負荷に依らない。
- *           **遷移は電圧では定義できない**（放しても波形が動かない）ので、
- *           駆動電流が初期値の 80% -> 20% に落ちる時間を入れてある。
- *
- * 入っていないセル: ADDBUF / REGBUF / TLAT / DEC0 / DEC2 / DEC16 など
- *   アレイ内部で abut して使う CLASS BLOCK のセル。P&R の行に流さないので
- *   タイミングを持たせる意味がない（機能は ngspice で確認済み）。
+ * Omitted cells: ADDBUF / REGBUF / TLAT / DEC0 / DEC2 / DEC16, etc.
+ *   CLASS BLOCK cells used by abutting inside arrays. Since they are not
+ *   placed in P&R rows, there is no point in giving them timing
+ *   (functionality has been verified with ngspice).
  */
 
 library (tr1um_typ_5v0_25c) {
@@ -70,13 +69,14 @@ library (tr1um_typ_5v0_25c) {
     index_2 ("10, 25, 50, 100, 200, 400, 800");
   }
   input_voltage (BUFTH_in) {
-    vil : 1.436;   /* 立下りのしきい値 VT- */
-    vih : 3.433;   /* 立上りのしきい値 VT+ */
+    vil : 1.436;   /* Falling threshold VT- */
+    vih : 3.433;   /* Rising threshold VT+ */
     vimin : -0.3;
     vimax : 5.3;
   }
 
-  /* パッドセル用。負荷が pF 台なので標準セルとは別の格子 */
+  /* For pad cells. Uses a separate grid from standard cells because loads
+     are in the pF range */
   lu_table_template (pad_template_7x7) {
     variable_1 : input_net_transition;
     variable_2 : total_output_net_capacitance;
@@ -89,7 +89,8 @@ library (tr1um_typ_5v0_25c) {
     index_1 ("0.25, 1.5, 8");
     index_2 ("1000, 2000, 5000, 10000, 20000, 35000, 50000");
   }
-  /* マクロ用。負荷の格子が標準セルと 1 点だけ違う（25 -> 20 fF） */
+  /* For macros. The load grid differs from standard cells at only 1 point
+     (25 -> 20 fF) */
   lu_table_template (mem_template_7x7) {
     variable_1 : input_net_transition;
     variable_2 : total_output_net_capacitance;
@@ -949,10 +950,11 @@ library (tr1um_typ_5v0_25c) {
       direction : input;
       capacitance : 63.517;
       max_transition : 16;
-      /* シュミットトリガ。立上りは 3.43V で、
-         立下りは 1.44V で切り替わる（ヒステリシス 2.00V）。
-         ライブラリ共通の input_threshold_pct 50 とは一致しないので、
-         遅延はその分を含めて入力遷移の軸で吸収させている。 */
+      /* Schmitt trigger. Switches at 3.43V on rising edge and
+         1.44V on falling edge (2.00V hysteresis).
+         Since this does not match the library-wide input_threshold_pct of 50,
+         that offset is included and absorbed into the input transition axis
+         for the delay. */
       input_signal_level : "BUFTH_in";
     }
     pin (Y) {
@@ -3980,13 +3982,15 @@ library (tr1um_typ_5v0_25c) {
   }
   cell (tr1um_os_sc_11t__RSLATCH) {
     area : 1603.8;
-    dont_use : true;   /* RTL で明示インスタンスする。ABC に組ませない */
+    /* Explicitly instantiate in RTL. Do not let ABC synthesize/infer it */
+    dont_use : true;
     dont_touch : true;
-    /* 測定条件: 測る側の出力に負荷を掃引、反対側の出力は 25 fF 固定 */
+    /* Measurement conditions: Sweep load on the measured output; fix the
+       opposite output at 25 fF */
     latch (IQ, IQN) {
       preset : "S";
       clear : "R";
-      /* NOR 型なので S=R=1 のときは Q=QB=L */
+      /* NOR-type, so Q=QB=L when S=R=1 */
       clear_preset_var1 : L;
       clear_preset_var2 : L;
     }
@@ -3994,8 +3998,9 @@ library (tr1um_typ_5v0_25c) {
       direction : input;
       capacitance : 77.007;
       max_transition : 16;
-      /* 状態が変わって残る最小の High パルス幅（50%-50%、入力遷移 0.1ns / 負荷 50fF)。
-         等比 10% 刻みの掃引で求めたので分解能は 10%。 */
+      /* Minimum High pulse width for state change to persist (50%-50%,
+         input transition 0.1ns / load 50fF). Determined via a geometric 10%
+         step sweep, so resolution is 10%. */
       timing () {
         related_pin : "R";
         timing_type : min_pulse_width;
@@ -4008,8 +4013,9 @@ library (tr1um_typ_5v0_25c) {
       direction : input;
       capacitance : 77.007;
       max_transition : 16;
-      /* 状態が変わって残る最小の High パルス幅（50%-50%、入力遷移 0.1ns / 負荷 50fF)。
-         等比 10% 刻みの掃引で求めたので分解能は 10%。 */
+      /* Minimum High pulse width for state change to persist (50%-50%,
+         input transition 0.1ns / load 50fF). Determined via a geometric 10%
+         step sweep, so resolution is 10%. */
       timing () {
         related_pin : "S";
         timing_type : min_pulse_width;

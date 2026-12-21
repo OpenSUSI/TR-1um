@@ -4,17 +4,17 @@ The TR-1um Open Source PDK project, a new NDA-Free PDK ecosystem in Japan, is su
 
 The original document and the DRC/LVS runsets are deliverable as-is by Tokai Rika. Yet, the OpenSUSI proposes new PDK package development based on the Drawing layer + MDP (Mask Development Preparation) procedure. Please see [Manifest](Document/Manifesto.md).
 
-**We welcome your feedback and advice.** We are also planning the Shuttle service once any budgets are in place.
+👉 **We welcome your feedback and advice.**
+
+- We are working on integrating the TR-1um Open-PDK into [**IIC-OSIC-TOOLS**](https://github.com/iic-jku/iic-osic-tools).
+- We are also preparing the `AI-assisted` Shuttle service [**OpenSUSI-MPW(2027)**](https://github.com/OpenSUSI/TR-1um_MPW_template_2027).
 
 # TR-1um Directory Structure 
 ```
-TR-1um -- openIP62 -- AnagixLoader
-       |           +- IP62
-       +- GDSII
-       +- Schematic
-       +- STDLIB ----- extracted 
-       |
-       +- libs.ref -- tr1um_os_sc_11t
+TR-1um -- openIP62  -- AnagixLoader
+       |            +- IP62
+       +- STDLIB    -- LogicCells
+       +- libs.ref  -- tr1um_os_sc_11t
        +- libs.tech -- klayout
        |            +- xschem 
        |            +- ngspice
@@ -26,12 +26,6 @@ Since the original DRC cannot check a full-custom layout, such as Standard Cell 
 
 ## openIP62 (AS-IS)
 The directory contains the original PDKs provided by [**Tokai Rika**](https://tr-semicon.tokai-rika.co.jp/foundry-service). It includes two main subdirectories: **AnagixLoader** and **IP62**. Detailed documentation and installation manuals (in Japanese) can be found in: **openIP62/IP62/Technology/doc**
-
-## GDSII
-Final GDSII data for 2025/09/24-25 OSS hands-on seminar on Kyushu university.
-
-## Schematic
-Final schematic data for 2025/09/24-25 OSS hands-on seminar on Kyushu university.
 
 ## STDLIB
 Extracted spice files from **openIP62/IP62/Basic/libraries/xxx.gds** by LVS operation which are including AD/AS/PD/PS information.
@@ -47,12 +41,11 @@ Imported STDCELLs from [TR-1um_C4004](https://github.com/jun1okamura/TR-1um_C400
 | - **lef**             | directory contains LEF file
 | - **lib**             | directory contains liberty file for Yosys Optimization and OpenROAD STA
 | - **simulation**      | directory contains spice files for ngspice
-| - **spice**           | directory contains spice file for KLayout LVS
+| - **spice**           | directory contains spice files for KLayout LVS
 | - **verilog**         | directory contains Verilog model file
 | - **xschem**          | directory contains Xschem schematic(.sch) and symbol(.sym) files
 
-## libs.tech
-**Try to align this to IIC-OSIC-TOOLS pdk directory** 
+## libs.tech 
 
 Currently working directry for Open Source Silicon community to exchange new idea and **drc** and **lvs** directories are active for KLayout DRC/LVS runset development. **TR-1um.lyp** is KLayout layer file for both **DRC** and **LVS**.
 Also Xschem symbol library development is ongoing. 
@@ -60,9 +53,9 @@ Also Xschem symbol library development is ongoing.
 ### Contents
 |                 | Description |
 | -------         | ---------   |
-| - **klayout**   | directory contain KLayout (DRC/LVS/PCells)
-| - **ngspice**   | directory is tentativly a symbolic link to the originals.
-| - **xschem**    | directory contain symbol library which under development.
+| - **klayout**   | directory contains KLayout (DRC/LVS/PCells) technology files
+| - **ngspice**   | directory contains ngspice models
+| - **xschem**    | directory contains symbol and schematic libraries
 
 ## Tools
 

@@ -2,8 +2,6 @@
 * /// models_IP62_mos_v2  ///
 * /// 2025.08.19 ARAKAWA Natsuki ///
 
-* simulator lang=spectre
-
 .param sdwidth=2.8u
 
 * // model PMOS ////////////////////////////////////////

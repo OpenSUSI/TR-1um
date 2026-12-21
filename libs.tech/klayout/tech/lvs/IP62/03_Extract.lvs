@@ -140,7 +140,7 @@ extract_devices(diode("DN", MDiode),                            # Floating Prote
 #
 tolerance("DN", "A", :relative => 0.0)                  # 0% tolerance
 tolerance("DN", "P", :relative => 0.0)                  # 0% tolerance
-tolerance("DP", "m", :relative => 0.0)                  # 0% tolerance
+tolerance("DN", "m", :relative => 0.0)                  # 0% tolerance
 #
 # ----- ------ ----- ----- ------ ----- ----- ------ -----
 # Resistor extraction
